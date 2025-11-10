@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container info-header">
+            <img src="./svg/logo.svg" width="100" alt="">
+
+            <div class="nav">
+                <a href="#home">ГЛАВНАЯ</a>
+                <a href="#menu">МЕНЮ</a>
+                <a href="#history">О НАС</a>
+                <a href="#bron">БРОНЬ</a>
+                <div class="icon">
+                    <img src="./svg/cart.svg" id="fosis" alt="">
+                    <div class="count">0</div>
+
+                    <div class="modal">
+                        <div class="modal-top">
+                            <h2>Products</h2>
+                            <img src="./images/close-icon.png" id="close" alt="">
+                        </div>
+                        <div class="modal-cart">
+                            <div class="product">
+                                <img src="./images/burger.png" id="cart">
+                                <div class="p-text">
+                                    <h2>Бургер макси</h2>
+                                    <p>50сом</p>
+                                    <button>remove</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="modal-bottom">
+                            <button onclick="clearCart()">clear</button>
+                        </div>
+                    </div>
+                </div>
+                <hr>
+                <div>
+                    <img src="./svg/phone.svg" alt="">
+                    <span>+999-888-76-54</span>
+                    <p>Свяжитесь с нами для
+                        бронирования</p>
+                </div>
+                <button>ЗАКАЗ СТОЛИКА</button>
+            </div>
+        </div>
+    </header>
+
+
+
+    <main>
+        <section class="com1" id="home">
+            <img src="./images/baner.png" alt="" class="baner">
+            <div class="container">
+                <div class="box">
+                    <h2>Добро пожаловать в</h2>
+                    <h1>Наш ресторан</h1>
+                    <p>ДОМ ЛУЧШЕЙ ЕДЫ</p>
+                    <button>VIEW MENU</button>
+                </div>
+        </section>
+
+        <section class="com2">
+            <div class="fox-container">
+                <div class="fox">
+                    <img src="./svg/food-icon.svg" alt="">
+                    <h2>Магическая <span>Атмосфера</span></h2>
+                    <p>В нашем заведении царит магическая атмосфера
+                        наполненная вкусными ароматами</p>
+                </div>
+                <div class="fox">
+                    <img src="./svg/food-icon.svg" alt="">
+                    <h2>Лучшее качество <span>Еды</span></h2>
+                    <p>Качество нашей
+                        Еды - отменное!
+                    </p>
+                </div>
+                <div class="fox">
+                    <img src="./svg/food-icon.svg" alt="">
+                    <h2>Недорогая <span>Еда</span></h2>
+                    <p>Стоимость нашей Еды зависит только от ее количества. Качество всегда на высоте!</p>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <section class="com3">
+
+            <div class="container">
+                <div class="info-kooks">
+                  <div class="kooks1" id="history">
+                        <h1>Наша <span>История</span></h1>
+                        <p>Как и у любого другого самобытного места, у нас есть своя, особая история. Идея ресторана
+                            пришла
+                            основателям неожиданно. Во время прогулки по лесу создатель нашего ресторана застрял в
+                            сотнях
+                            километров от ближайшего населенного пункта. Вдали от цивилизации и связи им пришлось
+                            навремя
+                            обустровать себе нехитрый быт, добывать и готовить себе еду.</p>
+                        <div class="port">
+                            <div class="item">
+                                <div class="number">93</div>
+                                <div class="label">Напитки</div>
+                            </div>
+                            <div class="item">
+                                <div class="number">206</div>
+                                <div class="label">Еда</div>
+                            </div>
+                            <div class="item">
+                                <div class="number">71</div>
+                                <div class="label">Закуски</div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+
+
+                    <div class="kooks2">
+                        <img src="./images/foods.png" alt="">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <article class="com4" id="bron">
+            <img src="./images/pizza.png" alt="" />
+            <div class="fon"></div>
+            <div class="container">
+                <div class="bron">
+                    <div class="bron-text">
+                        <h2>Отпразднуйте в одном из самых лучших ресторанов.</h2>
+                        <span>Только в этом месяце бизнес-ланч от 250 ₽</span>
+                    </div>
+                    <button>ЗАКАЗ СТОЛИКА</button>
+                </div>
+            </div>
+        </article>
+
+
+        <aside class="com5">
+            <div class="container info-com5">
+                <h2>Наши <span>Блюда</span></h2>
+
+                <div class="blyud">
+                    <img src="./images/blyud1.png" alt="" />
+                    <div class="burgers">
+                        <div class="burger-1">
+                            <img src="./images/blyud2.png" alt="" />
+                            <p>Гамбургер мини--------------------220 ₽</p>
+                        </div>
+                        <div class="burger-1">
+                            <img src="./images/blyud2.png" alt="" />
+                            <p>Гамбургер мини--------------------220 ₽</p>
+                        </div>
+                        <div class="burger-1">
+                            <img src="./images/blyud2.png" alt="" />
+                            <p>Гамбургер мини--------------------220 ₽</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+
+        <section class="menu" id="menu">
+
+            <img src="./images/menu.png" alt="">
+
+            <div class="info-menu container">
+                <h1>Наше меню</h1>
+                <div class="carts">
+                    <div class="cart">
+                        <div class="cart-image">
+                            <img src="./images/burger.png" alt="">
+                            <span>420</span>
+                        </div>
+                        <b>Гамбургер макси</b>
+                        <p>Максимально толстый слой мяса</p>
+                        <button>ЗАКАЗАТЬ</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+          <figure class="com7">
+                <div class="container todes-container">
+                    <p class="role">Я надолго запомню мой День рождения, проведённый в этом ресторане! Кусочек
+                        родной
+                        Армении!!!
+                        Отдельное спасибо за комплепент в виде фруктовой тарелки. Будем рекомендовать этот ресторан
+                        своим
+                        друзьям и родственникам также за рубежом, путешествующих в Санкт-Петербург!!!</p>
+                    <img src="./images/rewiev.png" alt="">
+                    <p class="name">Посетитель</p>
+                    <p class="name">Николай</p>
+                </div>
+            </figure>
+
+            <section class="com8">
+                <div class="container gallery">
+                    <h2>Галерея <span>Блюд</span></h2>
+
+                    <div class="gallery-grid">
+                        <img class="photo1" src="./images/wine-glasses.png" alt="Бокалы">
+                        <img src="./images/coffee-cup.png" alt="Кофе">
+                        <img src="./images/soup-bowl.png" alt="Суп">
+                        <img src="./images/coffee-cup.png" alt="Кофе">
+                        <img src="./images/soup-bowl.png" alt="Суп">
+                        <img class="photo1" src="./images/wine-glasses.png" alt="Бокалы">
+                    </div>
+                </div>
+            </section>
+
+            <section class="com9">
+                <div class="container povars">
+                    <h1>Наши <span>Повара</span></h1>
+
+                    <div class="photo-povars">
+                        <img src="./images/povar1.png" alt="">
+                        <img src="./images/povar2.png" alt="">
+                        <img src="./images/povar3.png" alt="">
+                    </div>
+                </div>
+            </section>
+
+            <section class="com10">
+                <div class="finall-container">
+                    <img src="./images/final-baner.png" alt="">
+                </div>
+            </section>
+
+
+    </main>
+
+    <footer></footer>
+
+
+
+
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
